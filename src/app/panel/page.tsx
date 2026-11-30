@@ -8,8 +8,9 @@ import { siteUrl } from "@/lib/utils";
 
 export const metadata = { title: "Resumen" };
 
-export default async function Page({ searchParams }: { searchParams: Promise<{ bienvenida?: string }> }) {
-  const { bienvenida } = await searchParams;
+export default async function Page({ searchParams }: { searchParams: Promise<{ bienvenida?: string; nueva?: string }> }) {
+  const { bienvenida: b, nueva } = await searchParams;
+  const bienvenida = b ?? nueva;
   const r = await requireRestaurant();
   const [{ products }, events] = await Promise.all([getMenu(r.id), getEvents(r.id, 7)]);
   const today = todayKey();
