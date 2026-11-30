@@ -2,13 +2,14 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BarChart3, Gift, LayoutGrid, Settings, ShoppingBag, UtensilsCrossed } from "lucide-react";
+import { BarChart3, Crown, Gift, LayoutGrid, Settings, ShoppingBag, UtensilsCrossed } from "lucide-react";
 
 const tabs = [
   { href: "/panel", label: "Resumen", icon: LayoutGrid },
   { href: "/panel/productos", label: "Platillos", icon: UtensilsCrossed },
   { href: "/panel/metricas", label: "Métricas", icon: BarChart3 },
   { href: "/panel/ajustes", label: "Ajustes", icon: Settings },
+  { href: "/panel/plan", label: "Mi plan", icon: Crown },
 ];
 const soon = [
   { label: "Lealtad", icon: Gift },
